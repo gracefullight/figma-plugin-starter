@@ -45,4 +45,4 @@ This command will create a production-ready version of the plugin in the `dist` 
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for more details.
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See the [LICENSE](./LICENSE) file for more details.
